@@ -6,7 +6,7 @@
 
 _None._
 
-## Accepted (28)
+## Accepted (29)
 
 - [FY-0001](records/0001-record-decisions.md) Record architecture decisions of
   the organization (2026-10-21)
@@ -65,6 +65,8 @@ _None._
 - [FY-0042](records/0042-set-up-the-dev-container-with-one-command-and-keep-worktrees-inside-it.md)
   Set up the dev container with one command and keep worktrees inside it
   (2026-11-23)
+- [FY-0044](records/0044-forbid-tool-configs-in-atom-workspace.md) Forbid
+  configuration files of atom tools in atom-workspace (2026-12-02)
 
 ## Rejected (0)
 
